@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 5d873649b4a5757489fbb57aa6a9241e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 828951604396674603
+    second: lvl1_bushes_map_0
+  - first:
+      213: 126358522992570099
+    second: lvl1_bushes_map_1
+  - first:
+      213: 3756713757707914947
+    second: lvl1_bushes_map_2
+  - first:
+      213: 2323333962507957342
+    second: lvl1_bushes_map_3
+  - first:
+      213: 3113147982619855336
+    second: lvl1_bushes_map_4
+  - first:
+      213: -8237658872975968048
+    second: lvl1_bushes_map_5
+  - first:
+      213: 1089751278697650512
+    second: lvl1_bushes_map_6
+  - first:
+      213: 4112865130971860175
+    second: lvl1_bushes_map_7
+  - first:
+      213: 8435224468960224457
+    second: lvl1_bushes_map_8
+  - first:
+      213: -751399787078932440
+    second: lvl1_bushes_map_9
+  - first:
+      213: 5379760887507093801
+    second: lvl1_bushes_map_10
+  - first:
+      213: 8847137904998974560
+    second: lvl1_bushes_map_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvl1_bushes_map_0
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1698
+        width: 804
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ecd0c9717018b00800000000000000
+      internalID: 828951604396674603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_1
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1349
+        width: 192
+        height: 553
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fea05d386ae0c100800000000000000
+      internalID: 126358522992570099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_2
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1017
+        width: 197
+        height: 963
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cec00b3247822430800000000000000
+      internalID: 3756713757707914947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_3
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 1260
+        width: 192
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5433e9ede32e3020800000000000000
+      internalID: 2323333962507957342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_4
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 1338
+        width: 433
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9c745989f143b20800000000000000
+      internalID: 3113147982619855336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_5
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 857
+        width: 433
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d83c6766e4fdad80800000000000000
+      internalID: -8237658872975968048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_6
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 934
+        width: 963
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0591d44a3039f1f00800000000000000
+      internalID: 1089751278697650512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_7
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 58
+        width: 192
+        height: 553
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc0ba4bb05d31930800000000000000
+      internalID: 4112865130971860175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_8
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 440
+        width: 804
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4ae0976ffef0570800000000000000
+      internalID: 8435224468960224457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_9
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 312
+        width: 192
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8282bdeefdd7295f0800000000000000
+      internalID: -751399787078932440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_10
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 341
+        width: 192
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92986642600c8aa40800000000000000
+      internalID: 5379760887507093801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl1_bushes_map_11
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 572
+        width: 433
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0648b5aec0957ca70800000000000000
+      internalID: 8847137904998974560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvl1_bushes_map_0: 828951604396674603
+      lvl1_bushes_map_1: 126358522992570099
+      lvl1_bushes_map_10: 5379760887507093801
+      lvl1_bushes_map_11: 8847137904998974560
+      lvl1_bushes_map_2: 3756713757707914947
+      lvl1_bushes_map_3: 2323333962507957342
+      lvl1_bushes_map_4: 3113147982619855336
+      lvl1_bushes_map_5: -8237658872975968048
+      lvl1_bushes_map_6: 1089751278697650512
+      lvl1_bushes_map_7: 4112865130971860175
+      lvl1_bushes_map_8: 8435224468960224457
+      lvl1_bushes_map_9: -751399787078932440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
