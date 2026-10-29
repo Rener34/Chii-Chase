@@ -1,37 +1,78 @@
 using UnityEngine;
+using UnityEngine.AI;
 
 public class EnemyController : MonoBehaviour
 {
-	public Transform player;
-	public float moveSpeed = 3.5f;
-	private Rigidbody2D rb;
+    public Transform player;
+    private NavMeshAgent agent;
+    private bool isPlacedOnNavMesh = false;
 
-	void Start()
-	{
-		rb = GetComponent<Rigidbody2D>();
+    void Start()
+    {
+        agent = GetComponent<NavMeshAgent>();
 
-		//automatically find the player if not manually assigned in the inspector
-		if (player == null)
-		{
-			GameObject playerObj = GameObject.FindWithTag("Player");
-			if (playerObj != null)
-			{
-				player = playerObj.transform;
-			}
-		}
-	}
+        // Essential for 2D top-down
+        agent.updateRotation = false;
+        agent.updateUpAxis = false;
 
-	void FixedUpdate()
-	{
-		//Chase player if reference exists
-		if (player != null)
-		{
-			//calculate direction to the player
-			Vector2 direction = (player.position - transform.position).normalized;
+        // Fallback: If player slot is empty, find by tag
+        if (player == null)
+        {
+            GameObject foundPlayer = GameObject.FindWithTag("Player");
+            if (foundPlayer != null)
+            {
+                player = foundPlayer.transform;
+            }
+        }
 
+        // Safely snap Anako onto the nearest point of the NavMesh
+        NavMeshHit hit;
+        if (NavMesh.SamplePosition(transform.position, out hit, 10.0f, NavMesh.AllAreas))
+        {
+            agent.Warp(hit.position);
+            isPlacedOnNavMesh = true;
+        }
+    }
 
-			Vector2 targetVelocity = direction * moveSpeed;
-			rb.linearVelocity = Vector2.Lerp(rb.linearVelocity, targetVelocity, 10f * Time.fixedDeltaTime);
-		}
-	}
+    void Update()
+    {
+        if (isPlacedOnNavMesh && player != null && agent != null && agent.enabled)
+        {
+            agent.SetDestination(player.position);
+        }
+    }
+
+    // Detects when Anako touches Chiikawa
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        // Checks if the object that touched Anako is the Player
+        if (other.CompareTag("Player"))
+        {
+            Debug.Log("Game Over! Anako caught Chiikawa!");
+            
+            // Hide player sprite so it looks like they were caught
+            other.gameObject.SetActive(false); 
+
+            // Stop Anako's movement
+            if (agent != null)
+            {
+                agent.isStopped = true;
+            }
+
+            // Trigger the Game Over UI screen via our GameManager
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.TriggerGameOver();
+            }
+            else
+            {
+                // Fallback just in case GameManager isn't initialized yet
+                GameManager manager = Object.FindFirstObjectByType<GameManager>();
+                if (manager != null)
+                {
+                    manager.TriggerGameOver();
+                }
+            }
+        }
+    }
 }
