@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/chii-chase_project.unity
     guid: 3b6d9ee057832904c8fb12285bf8f415
+  - enabled: 1
+    path: Assets/Scenes/chii-chase_lvl2.unity
+    guid: 4e5534c567f48004e97baa8ae983a326
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
